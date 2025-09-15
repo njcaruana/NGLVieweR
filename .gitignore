@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+create_widget.R
+inst/doc
+.Rdata
+.httr-oauth
+.DS_Store
+.quarto

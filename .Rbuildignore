@@ -1,0 +1,14 @@
+.gitignore
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^man/figures/pkgdown$
+^pkgdown$
+^README\.Rmd$
+^create_widget\.R$
+^LICENSE\.md
+^\.github$
+^cran-comments\.md$
+^CRAN-RELEASE$
+^.*\.Rproj$
+^\.Rproj\.user$
